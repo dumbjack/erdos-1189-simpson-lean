@@ -1,0 +1,26 @@
+schema_version: "0.4"
+title: "Simpson's Theorem (1985): Exponential Upper Bound on Moduli of Irreducible Covering Sets (Erdős Problem 1189)"
+description: >
+  Lean 4 formalization by Gemini Neon of Simpson's theorem (1985)
+  (Erdos1189.erdos_1189.variants.simpson from google-deepmind/formal-conjectures):
+  for every irreducible covering set M of the integers, every modulus n ∈ M satisfies
+  n ≤ 2 ^ (M.card - 1). Proved via strong induction on the modulus using prime residue
+  class decomposition and the Chinese Remainder Theorem, establishing the sharper
+  Simpson–Berger–Felzenbaum–Fraenkel bound 1 + ∑_{p | n} v_p(n) * (p - 1) ≤ M.card.
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/ErdosProblems/1189.lean"
+  theorems:
+    - "Erdos1189.erdos_1189.variants.simpson"
+references:
+  - "R. J. Simpson, Regular coverings of the integers by arithmetic progressions, Acta Arith. 45 (1985), 145–152."
+  - "P. Balister, B. Bollobás, R. Morris, J. Sahasrabudhe, M. Tiba, The structure and number of Erdős covering systems, J. Eur. Math. Soc. 26 (2024), 75–109, Theorem 2.4."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"
